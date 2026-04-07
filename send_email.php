@@ -19,7 +19,7 @@ function send_2fa_code($to_email, $user_name, $code) {
         $mail->Host       = 'smtp.gmail.com';
         $mail->SMTPAuth   = true;
         $mail->Username   = 'emenikechukwuka65@gmail.com'; // ← CHANGE THIS
-        $mail->Password   = 'xrvrymtllflmkhuh'; // ← CHANGE THIS (16-char app password)
+        $mail->Password   = 'check your own page'; // ← CHANGE THIS (16-char app password)
         $mail->SMTPSecure = PHPMailer::ENCRYPTION_SMTPS;
         $mail->Port       = 465;
         $mail->SMTPDebug  = 0; // Change to 2 for debugging
@@ -64,7 +64,7 @@ function send_password_reset($to_email, $user_name, $reset_link) {
         $mail->Host       = 'smtp.gmail.com';
         $mail->SMTPAuth   = true;
         $mail->Username   = 'emenikechukwuka65@gmail.com'; // ← CHANGE THIS
-        $mail->Password   = 'xrvrymtllflmkhuh'; // ← CHANGE THIS
+        $mail->Password   = 'pin check account'; // ← CHANGE THIS
         $mail->SMTPSecure = PHPMailer::ENCRYPTION_SMTPS;
         $mail->Port       = 465;
 
